@@ -1,6 +1,6 @@
 # Week 01 Lab: Threat Intelligence Research (SolarWinds Orion / SUNBURST)
 
-**Analyst:** Tarikul Islam (`tarikul-cyber30`)  
+**Analyst:** Faria Yasmin Jui  
 **Role:** Junior SOC Analyst (SecureCorp Scenario)  
 **Threat Actor:** APT29 (Cozy Bear / The Dukes / NOBELIUM)  
 **Campaign:** SolarWinds Orion Supply Chain Compromise (SUNBURST / Solorigate)
