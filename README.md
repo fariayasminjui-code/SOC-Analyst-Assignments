@@ -11,7 +11,7 @@ This repository contains my weekly coursework and practical lab submissions for 
 
 | Week | Topic | Contents | Status |
 | :--- | :--- | :--- | :--- |
-| **Week 01** | [Threat Intelligence — SolarWinds SUNBURST](./Week-01-Threat-Intelligence/) | Threat Intelligence Report, MITRE ATT&CK Navigator JSON, STIX 2.1 IOCs, Evidence | Completed |
+| **Week 01** | [Threat Intelligence — SolarWinds SUNBURST](./Week-01-Threat-Intelligence/) | Threat Intelligence Report, MITRE ATT&CK Navigator JSON, STIX 2.1 IOCs, Evidence | |
 | **Week 02** | [Week 02](./Week-02/) | 
 | **Week 03** | [Week 03](./Week-03/) | 
 | **Week 04** | [Week 04](./Week-04/) |
