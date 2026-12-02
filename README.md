@@ -1,6 +1,6 @@
 # SOC Analyst Assignments
 
-**Author:** Faria Yasmin Jui ([`@fariayasminjui-code`](https://github.com/fariayasminjui-code))  
+**Author:** **Faria Yasmin Jui** ([`@fariayasminjui-code`](https://github.com/fariayasminjui-code))  
 **Focus:** Security Operations, Threat Intelligence, Detection & Incident Response
 
 This repository contains my weekly coursework and practical lab submissions for the SOC Analyst track. Each week's folder stores the corresponding investigation reports, structured threat data, and supporting evidence.
@@ -38,4 +38,3 @@ SOC-Analyst-Assignments/
 │   └── README.md
 └── Week-04/
     └── README.md
-```
