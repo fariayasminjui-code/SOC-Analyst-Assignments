@@ -1,4 +1,4 @@
-**Week 01: Threat Intelligence — SolarWinds Orion (SUNBURST)**
+# Week 01: Threat Intelligence — SolarWinds Orion (SUNBURST)
 
 **Submitted By:** Faria Yasmin Jui (`fariayasminjui-code`)  
 **Subject:** Software Supply Chain Threat Intelligence & ATT&CK Mapping  
